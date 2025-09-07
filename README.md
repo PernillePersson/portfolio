@@ -3,7 +3,7 @@ Her finder du et udvalg af projekter, jeg har arbejdet på – både egne og sam
 
 ---
 
-## Eksamensprojekter
+## 🎓 Eksamensprojekter
 
 ### [Ludo – test environment & softwarekvalitet (Softwareudvikler)](https://github.com/TheWolfKnight/SWV25-Ludo-Stable)
 - Fokus på testmiljø, softwarekvalitet og samarbejde.  
@@ -43,7 +43,7 @@ Her finder du et udvalg af projekter, jeg har arbejdet på – både egne og sam
 
 ---
 
-## 🛠 Egne projekter
+## 👩‍💻 Egne projekter
 
 ### [Textbased RPG (C#)](https://github.com/PernillePersson/TextbasedRPG)  
 - Console-baseret RPG-spil i C#.  
