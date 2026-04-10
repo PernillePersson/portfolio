@@ -62,7 +62,7 @@ Her finder du et udvalg af projekter, jeg har arbejdet på – både egne og sam
 
 ---
 
-### [Filmaficionados – film library (C#)](https://github.com/PernillePersson/Filmaficionados)
+### [Filmaficionados – film library (java)](https://github.com/PernillePersson/Filmaficionados)
 - Selvstændigt eksamensprojekt.  
   *Independent exam project.*
 - Film-bibliotek med rating, kategorisering og trailer-afspilning.  
